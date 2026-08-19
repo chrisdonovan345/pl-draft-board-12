@@ -1,0 +1,785 @@
+{
+  "season": "2026-27",
+  "updated": "2026-08-14",
+  "window_close": "2026-09-01 23:00 BST",
+  "sources_note": "Confirmed deals: ESPN PL transfer roundup Aug 13 2026 + PL Transfer Watch. Rumors: Guardian/Athletic/Sky window reporting (treat as soft). WC notes: ESPN club WC impact pieces Jul 2026.",
+  "intel_principles": [
+    "Confirmed ins/outs > strong rumors > weak links.",
+    "New arrivals can steal minutes from incumbents even if the incumbent 'won' preseason.",
+    "Exit risk (sale/abroad) kills season-long FPts — fade or handcuff until window closes Sep 1.",
+    "A rumored move to another Premier League club can raise expected FPts if the new job is better (more minutes, better attack, clearer role). That is transfer upside, not a stay-put fail.",
+    "Breakout / ceiling is a real asset: new system, vacated usage (Salah/Rogers-type holes), year-2 strikers, or a projection that already prices a leap. Rank the expected season first, then let ceiling pull names up when the path is real.",
+    "Preseason XI is a weak signal: World Cup returnees often miss friendlies; do not over-rank pure preseason minutes.",
+    "Returning from one-off injury / WC load: still draft if not chronically injury-prone; price in slow August start.",
+    "Chronically injury-prone + new competition for role = hard fade.",
+    "Anything that moves fair-pick minutes is draft intel — write it down and re-rank."
+  ],
+  "excluded_from_pool": [
+    "Mohamed Salah",
+    "Jarrod Bowen",
+    "Joao Gomes",
+    "João Gomes"
+  ],
+  "later_pickup": [
+    {
+      "name": "João Gomes",
+      "id": "068yd",
+      "team": "AVL",
+      "pos": "M",
+      "note": "Hurt in a preseason match — OFF BOARD for this draft. Keep him for waivers once the league is actually going."
+    }
+  ],
+  "left_pl_or_unavailable": [
+    {"name": "Mohamed Salah", "note": "Released / left league — OFF BOARD"},
+    {"name": "Jarrod Bowen", "note": "Left league — OFF BOARD"},
+    {"name": "João Gomes", "note": "Preseason injury — OFF BOARD for draft. Later FA pickup when the season is underway."},
+    {"name": "Casemiro", "note": "Inter Miami (free) — OFF PL"},
+    {"name": "Bernardo Silva", "note": "Real Madrid (free) — OFF PL"},
+    {"name": "Ibrahima Konaté", "note": "Real Madrid (free) — OFF PL"},
+    {"name": "Anthony Gordon", "note": "Barcelona £60.5m — OFF PL"},
+    {"name": "Leandro Trossard", "note": "Besiktas £17m — OFF PL"},
+    {"name": "Marc Cucurella", "note": "Real Madrid £51.8m — OFF PL"},
+    {"name": "Lucas Digne", "note": "PSG — OFF PL"},
+    {"name": "Rasmus Højlund", "note": "Napoli — OFF PL"},
+    {"name": "Andy Robertson", "note": "Still PL (→ Tottenham free)"}
+  ],
+  "global_watch": [
+    "Window open until 1 Sep — late deals can flip fair picks after your early rounds.",
+    "Rodri: WC POTY narrative + Barcelona improved bid reports + back surgery chatter — City midfield minutes unstable if he leaves or is out long.",
+    "Cristian Romero: Atlético deal reporting (~£34m) — Spurs CB minutes open for van de Ven / van Hecke / Senesi.",
+    "Do not zero a star only because they skipped early friendlies post-WC.",
+    "14 Aug ESPN completed-deals pass: Gakpo still Liverpool; Johnson to Everton; Wilson to Leeds; Gomes to Villa; Tzolis to Arsenal; Diomande to Forest; Chavarría to Chelsea."
+  ],
+  "teams": [
+    {
+      "id": "MCI",
+      "name": "Manchester City",
+      "manager": "Enzo Maresca",
+      "manager_note": "Post-Guardiola. Positional 4-3-3 / control midfield. Anderson is the midfield poster signing.",
+      "formation": "4-3-3 / 4-2-3-1 hybrid",
+      "pred_finish": 1,
+      "ins_confirmed": [
+        "Elliot Anderson (NOT) £116m",
+        "Jeremy Monga (LEI)",
+        "Gerónimo Rulli (Marseille)"
+      ],
+      "outs_confirmed": [
+        "Bernardo Silva → Real Madrid free",
+        "John Stones → Inter free",
+        "Manuel Akanji → Inter",
+        "Nathan Aké → Fenerbahce",
+        "James Trafford → Leeds £40m"
+      ],
+      "rumored_in": [
+        {"player": "Enzo Fernández / other control 8s", "threat_to": ["Anderson minutes share", "Reijnders"], "heat": "medium", "note": "Barça bid for Rodri has City shopping midfield covers"}
+      ],
+      "rumored_out": [
+        {"player": "Rodri", "to": "Barcelona / Real Madrid interest", "heat": "high", "note": "Improved Barça bid ~£51m reported; also back surgery risk after WC — dual exit/injury threat"},
+        {"player": "Phil Foden", "to": "rotation / occasional links", "heat": "low", "note": "More minutes risk than sale risk"}
+      ],
+      "minutes_favorites": ["Haaland", "Semenyo", "Cherki", "Doku", "Guehi", "Anderson", "Donnarumma", "Nunes"],
+      "minutes_threats": [
+        "Anderson lands in Rodri/Bernardo void — good for Anderson volume, not a pure 6.",
+        "Guehi locks CB with Dias; Gvardiol/Aït-Nouri compete wide-back.",
+        "Foden/Doku/Semenyo fight two wide slots — do not draft three City wingers."
+      ],
+      "wc_preseason": "England group (Guehi, Anderson, O'Reilly, Trafford) returned late. Rodri/Cherki went deep with Spain. Missing early friendlies ≠ benched for season.",
+      "injury_watch": [
+        {"player": "Rodri", "note": "Back surgery chatter post-WC — if out long, Anderson/Nunes/Reijnders soak mid minutes", "chronic": false},
+        {"player": "Haaland", "note": "Usually durable; draft as locked 9", "chronic": false}
+      ],
+      "fan_pulse": "Maresca era = structure mids + Haaland. Bernardo exit is real; do not draft him. Rodri situation is the chaos lever.",
+      "fantasy_note": "Haaland/Semenyo/Cherki/Guehi/Anderson core. Fade Foden at star ADP. Monitor Rodri until window + medical clear.",
+      "edge_notes": "If Rodri sold or sidelined, Anderson fair pick jumps. If Rodri stays fit, Anderson still starts but ceiling is shared."
+    },
+    {
+      "id": "ARS",
+      "name": "Arsenal",
+      "manager": "Mikel Arteta",
+      "manager_note": "Continuity coach. Still 4-3-3 control.",
+      "formation": "4-3-3",
+      "pred_finish": 2,
+      "ins_confirmed": [
+        "Bruno Guimarães (NEW) £75m",
+        "Piero Hincapié (Leverkusen) permanent",
+        "Illan Meslier (LEE) free",
+        "Christos Tzolis (Club Brugge) £34m"
+      ],
+      "outs_confirmed": [
+        "Leandro Trossard → Besiktas £17m",
+        "Jakub Kiwior → Porto",
+        "Karl Hein → Werder",
+        "Christian Nørgaard → Everton"
+      ],
+      "rumored_in": [
+        {"player": "Further wide / 9 depth", "threat_to": ["Martinelli", "Trossard void", "Gyökeres share"], "heat": "low", "note": "Tzolis is the confirmed wide add — threatens Martinelli/Madueke more than Saka"}
+      ],
+      "rumored_out": [
+        {"player": "Gabriel Martinelli", "to": "Turkey links reported", "heat": "medium", "note": "If he stays, rotation F; if he leaves, open minutes for Tzolis/Eze/Madueke"}
+      ],
+      "minutes_favorites": ["Saka", "Rice", "Gabriel", "Guimarães", "Raya", "Timber", "Hincapié/Saliba when fit"],
+      "minutes_threats": [
+        "Guimarães + Zubimendi/Rice = crowded mid — Ødegaard still 10 but less 'triple mid stack'.",
+        "Hincapié permanent threatens pure CB/LB rotation (Calafiori/MLS).",
+        "Tzolis competes for LW/RW bench → not a Saka threat."
+      ],
+      "wc_preseason": "ESPN: Saliba reinjured back in WC semi — lengthy layoff risk. Rice & Saka looked heavy for England — possible soft August, not season write-offs.",
+      "injury_watch": [
+        {"player": "William Saliba", "note": "WC back re-injury — lengthy absence risk; Gabriel becomes clearer CB1", "chronic": false},
+        {"player": "Bukayo Saka", "note": "WC fatigue; still locked when available — not injury-prone archetype", "chronic": false},
+        {"player": "Declan Rice", "note": "WC load; draft as volume mid with possible GW1-3 ease-in", "chronic": false},
+        {"player": "Martin Ødegaard", "note": "Prior durability questions — monitor, don't zero", "chronic": true}
+      ],
+      "fan_pulse": "Guima is the mid upgrade everyone wanted. Gabriel > Saliba for early weeks if Saliba is out. Don't panic-sell Saka/Rice for missing friendlies.",
+      "fantasy_note": "Saka/Rice/Gabriel/Guima. Saliba only at a discount until return date known. Trossard off board.",
+      "edge_notes": "Martinelli rumor + Tzolis arrival = do not pay for ARS third attacker early."
+    },
+    {
+      "id": "LIV",
+      "name": "Liverpool",
+      "manager": "Andoni Iraola",
+      "manager_note": "High press, aggressive FBs (Bournemouth DNA). Post-Slot.",
+      "formation": "4-2-3-1 / 4-3-3 press",
+      "pred_finish": 3,
+      "ins_confirmed": [
+        "Jérémy Jacquet (Rennes) £55m",
+        "Víctor Muñoz (Osasuna) £35m",
+        "Ronald Araújo (Barcelona) loan",
+        "Samuel Martinez (Atlético Nacional)"
+      ],
+      "outs_confirmed": [
+        "Mohamed Salah released — OFF BOARD",
+        "Andy Robertson → Tottenham free",
+        "Ibrahima Konaté → Real Madrid free",
+        "Rhys Williams released"
+      ],
+      "rumored_in": [
+        {"player": "Bradley Barcola", "threat_to": ["Gakpo", "Ekitike", "wide Isak usage"], "heat": "medium", "note": "Guardian rumor mill — would compress front-three minutes"},
+        {"player": "Adam Wharton", "threat_to": ["Mac Allister", "Gravenberch", "Jones"], "heat": "medium", "note": "SI: LIV in Wharton sweepstakes — midfield minutes threat if signed"}
+      ],
+      "rumored_out": [
+        {"player": "Cody Gakpo", "to": "Tottenham links not completed as of 14 Aug", "heat": "low", "note": "ESPN completed list still has him at Liverpool. Price LIV Salah-void minutes, not a locked Spurs LW."},
+        {"player": "Alexis Mac Allister", "to": "fan 'potential out' lists", "heat": "low", "note": "Not confirmed — still draftable mid depth"}
+      ],
+      "minutes_favorites": ["Szoboszlai", "Gakpo", "van Dijk", "Wirtz", "Gravenberch", "Kerkez", "Araújo/Jacquet CB pair"],
+      "minutes_threats": [
+        "Salah gone — Gakpo/Wirtz/Szobo inherit chance share.",
+        "Konaté gone — Araújo loan + Jacquet are the new CB partners for VvD.",
+        "Barcola/Wharton rumors would change fair picks fast if they land before Sep 1."
+      ],
+      "wc_preseason": "Wirtz, Isak, VvD, Gravenberch, Gakpo out at R32 — earlier return, cleaner preseason than deep-run clubs. Use that as a small plus, not gospel.",
+      "injury_watch": [
+        {"player": "Alexander Isak", "note": "Thin 25/26 + always minutes risk; talent remains — only at discount", "chronic": true},
+        {"player": "Alisson", "note": "Standard GK durability", "chronic": false}
+      ],
+      "fan_pulse": "Iraola full-backs (Kerkez/Frimpong) hyped. Nobody serious is drafting Salah. Isak still a religion for some — you should not pay 1st-round.",
+      "fantasy_note": "Szobo/Gakpo/VvD/Wirtz. Kerkez upside. Isak only if market collapses. Watch Barcola/Wharton news before mid picks.",
+      "edge_notes": "Confirmed CB overhaul after Konaté — don't draft 'old LIV CB order'."
+    },
+    {
+      "id": "MUN",
+      "name": "Manchester United",
+      "manager": "Michael Carrick",
+      "manager_note": "Permanent. 4-2-3-1 — NOT Amorim 3-4-3. Full-backs + double pivot + Bruno 10.",
+      "formation": "4-2-3-1 (OOP 4-4-2)",
+      "pred_finish": 4,
+      "ins_confirmed": [
+        "Andrey Santos (CHE) £48m",
+        "Youri Tielemans (AVL) £35m",
+        "Karl Darlow (LEE) free",
+        "Tynan Thompson (TOT)"
+      ],
+      "outs_confirmed": [
+        "Casemiro → Inter Miami free — OFF PL",
+        "Rasmus Højlund → Napoli £43m",
+        "André Onana → Trabzonspor loan",
+        "Jadon Sancho released",
+        "Tyrell Malacia released"
+      ],
+      "rumored_in": [
+        {"player": "Eduardo Camavinga", "threat_to": ["Mainoo", "Santos", "Ugarte", "Tielemans"], "heat": "medium", "note": "SI: Camavinga–United chatter — would reshape pivot"},
+        {"player": "Any new 9", "threat_to": ["Sesko", "Cunha as 9"], "heat": "low", "note": "Højlund sold; Sesko/Cunha hold the 9 band for now"}
+      ],
+      "rumored_out": [
+        {"player": "Patrick Dorgu", "to": "role drop more than sale", "heat": "low", "note": "Amorim WB role gone — full-back/rotation only under Carrick"}
+      ],
+      "minutes_favorites": ["Bruno Fernandes", "Cunha", "Mbeumo", "Amad", "Tielemans/Santos pivot", "Dalot"],
+      "minutes_threats": [
+        "Casemiro gone — Santos + Tielemans + Mainoo/Ugarte fight the double pivot (good for whoever wins, bad for drafting two).",
+        "Højlund gone — Sesko is the speculative 9, Cunha can play 9 or wide.",
+        "Dorgu is not a locked WB scorer anymore."
+      ],
+      "wc_preseason": "Carrick friendlies used 4-2-3-1 and wide pace. WC returnees still reintegrating — don't crown preseason-only starters over Bruno/Cunha/Mbeumo.",
+      "injury_watch": [
+        {"player": "Bruno Fernandes", "note": "Ironman — draft without fear", "chronic": false},
+        {"player": "Lisandro Martínez / CB group", "note": "Club history of CB absences — draft FB/attackers first", "chronic": true}
+      ],
+      "fan_pulse": "Bruno system player. Casemiro leavers are correct. Dorgu ADP from Amorim era is a trap.",
+      "fantasy_note": "Bruno 1.01. Cunha/Mbeumo next. Tielemans/Santos mid depth. Fade Casemiro (gone) and Dorgu at cost.",
+      "edge_notes": "Camavinga if signed before your mid rounds = re-rank MUN mids immediately."
+    },
+    {
+      "id": "CHE",
+      "name": "Chelsea",
+      "manager": "Xabi Alonso",
+      "manager_note": "New. May lean back-three variants (Leverkusen). Preseason still clarifying.",
+      "formation": "3-4-2-1 / 3-4-3 lean (watch)",
+      "pred_finish": 5,
+      "ins_confirmed": [
+        "Morgan Rogers (AVL) £117m",
+        "Maxence Lacroix (CRY)",
+        "Danny Welbeck (BHA)",
+        "Pep Chavarría (Rayo) LB",
+        "Marco Palestra (Atalanta) £47m",
+        "Emmanuel Emegha (Strasbourg)",
+        "Geovany Quenda (Sporting)",
+        "Jordan Henderson free",
+        "Valentin Barco (Strasbourg)"
+      ],
+      "outs_confirmed": [
+        "Marc Cucurella → Real Madrid £51.8m",
+        "Andrey Santos → Man Utd £48m",
+        "Trevoh Chalobah → Como £25m",
+        "Alejandro Garnacho → Villa loan",
+        "Tyrique George → Everton"
+      ],
+      "rumored_in": [
+        {"player": "More attack depth always possible", "threat_to": ["Neto", "Estevão", "Welbeck"], "heat": "low", "note": "Already hyper-loaded attack — dilution is the default risk"}
+      ],
+      "rumored_out": [
+        {"player": "Rotation attackers (Neto/Estevão/Quenda)", "to": "minutes death more than sale", "heat": "medium", "note": "Rogers + Palmer + João Pedro soak the valuable roles"}
+      ],
+      "minutes_favorites": ["Palmer", "Enzo Fernández", "João Pedro", "Rogers", "Caicedo", "Lacroix", "Chavarría/James"],
+      "minutes_threats": [
+        "Rogers mega-fee = locked attacker; squeezes Neto/Estevão/Welbeck.",
+        "Cucurella sold — Chavarría is the LB/LWB add; James fitness still the RB question.",
+        "Lacroix from Palace = CB minutes in Alonso back three."
+      ],
+      "wc_preseason": "Bloated squad + new coach + WC returns = ignore one random friendly XI. Trust fees + prior PL production.",
+      "injury_watch": [
+        {"player": "Reece James", "note": "Chronically injury-prone — only late if cheap", "chronic": true},
+        {"player": "Cole Palmer", "note": "Prior soft-tissue year; still the creative hub when fit", "chronic": false}
+      ],
+      "fan_pulse": "Rogers fee makes him undroppable in fan minds. Palmer still the guy. Don't roster three CHE attackers.",
+      "fantasy_note": "Palmer/Enzo/JPedro/Rogers. Lacroix if Alonso uses 3atb. Fade pure hype kids early.",
+      "edge_notes": "Garnacho on loan at Villa — not a CHE asset."
+    },
+    {
+      "id": "NEW",
+      "name": "Newcastle United",
+      "manager": "Matthias Jaissle",
+      "manager_note": "Appointed Aug 2026 after Howe. Brand-new system — variance high.",
+      "formation": "4-2-3-1 / 4-3-3 (TBD)",
+      "pred_finish": 6,
+      "ins_confirmed": [
+        "Bazoumana Touré (Hoffenheim) £42m",
+        "Sean Steur (Ajax) £23m",
+        "Ewen Jaouen (Reims)",
+        "Aladji Bamba (Monaco)",
+        "Lukáš Horníček (Braga)"
+      ],
+      "outs_confirmed": [
+        "Bruno Guimarães → Arsenal £75m",
+        "Sandro Tonali → Tottenham £100m",
+        "Anthony Gordon → Barcelona £60.5m",
+        "Kieran Trippier → Wolves free",
+        "Matt Targett released"
+      ],
+      "rumored_in": [
+        {"player": "Replacement 6/8 still likely", "threat_to": ["Joelinton", "Miley", "Touré/Steur"], "heat": "high", "note": "Lost both Guima and Tonali — must re-buy midfield; new names can leapfrog"}
+      ],
+      "rumored_out": [
+        {"player": "Further sales of veterans", "to": "possible", "heat": "low", "note": "Squad already gutted of star mid/wide"}
+      ],
+      "minutes_favorites": ["Barnes", "Touré/Steur (if starting)", "Pope", "Botman/Thiaw", "Woltemade"],
+      "minutes_threats": [
+        "Gordon/Tonali/Guima all gone — old NEW stacks are dead.",
+        "Jaissle unknown XI — prefer only clear PL producers (Barnes) until 4–6 GWs of data."
+      ],
+      "wc_preseason": "New manager + late appointment (5 Aug) + WC returns = maximum uncertainty. Preseason under Jaissle is short — lean on talent not friendlies.",
+      "injury_watch": [
+        {"player": "Sven Botman", "note": "Prior major knee history — talent when fit, not ironman", "chronic": true}
+      ],
+      "fan_pulse": "Panic is correct: spine of midfield sold. Don't reach for NEW mid on name value.",
+      "fantasy_note": "Barnes if priced right. Avoid Guima/Tonali/Gordon (gone). Wait on new mids.",
+      "edge_notes": "If Jaissle names a locked double-pivot in friendlies, that's one of few useful preseason signals."
+    },
+    {
+      "id": "AVL",
+      "name": "Aston Villa",
+      "manager": "Unai Emery",
+      "manager_note": "Stable 4-2-3-1 block. Big summer churn of stars.",
+      "formation": "4-2-3-1",
+      "pred_finish": 7,
+      "ins_confirmed": [
+        "João Gomes (WOL) £34m",
+        "Johan Manzambi (Freiburg) ~£59.5m",
+        "Alejandro Garnacho (CHE) loan",
+        "Modou Keba Cisse (LASK)"
+      ],
+      "outs_confirmed": [
+        "Morgan Rogers → Chelsea £117m",
+        "Youri Tielemans → Man Utd £35m",
+        "Lucas Digne → PSG",
+        "Evann Guessand → Palace loan",
+        "Donyell Malen → Roma"
+      ],
+      "rumored_in": [
+        {"player": "LB replacement for Digne", "threat_to": ["Maatsen", "Cash inverted usage"], "heat": "medium", "note": "Sky: talks for a LB after Digne to PSG"}
+      ],
+      "rumored_out": [],
+      "minutes_favorites": ["Watkins", "McGinn", "Manzambi", "Emi Martínez", "Cash", "Garnacho (loan upside)"],
+      "minutes_threats": [
+        "Rogers sold — Watkins loses his best partner; Garnacho/Manzambi inherit creative minutes.",
+        "Tielemans sold — Manzambi/McGinn inherit the mid until Gomes is back.",
+        "João Gomes preseason injury — OFF DRAFT BOARD. Later FA, not a draft pick.",
+        "Digne sold — LB scoring path weaker until new LB locked."
+      ],
+      "wc_preseason": "Onana ACL at WC — long-term out. Watkins/Emi/Konsa went deep; possible soft start, still season assets if not chronic.",
+      "injury_watch": [
+        {"player": "João Gomes", "note": "Hurt in a preseason match — OFF BOARD for the draft. Watch waivers once the league starts.", "chronic": false},
+        {"player": "Amadou Onana", "note": "ACL at WC — OUT for season planning", "chronic": false},
+        {"player": "Ollie Watkins", "note": "WC load only — still the 9", "chronic": false}
+      ],
+      "fan_pulse": "Rogers exit hurts fantasy stacks. Watkins still the constant.",
+      "fantasy_note": "Watkins first. Manzambi as the new mid value. Gomes is later-FA only after the preseason knock. Rogers is CHE now. Onana off plans.",
+      "edge_notes": "Garnacho loan — late upside if Emery starts him wide."
+    },
+    {
+      "id": "TOT",
+      "name": "Tottenham Hotspur",
+      "manager": "Roberto De Zerbi",
+      "manager_note": "Possession + high line. Big spenders this window.",
+      "formation": "4-2-3-1 / 4-3-3",
+      "pred_finish": 8,
+      "ins_confirmed": [
+        "Sandro Tonali (NEW) £100m",
+        "Mateus Fernandes (WHU) £85m",
+        "Jan-Paul van Hecke (BHA) £52m",
+        "Andy Robertson (LIV) free",
+        "Marcos Senesi (BOU) free",
+        "Martin Dúbravka (BUR) free"
+      ],
+      "outs_confirmed": [
+        "Luka Vušković → Brighton £50m",
+        "Manor Solomon → West Ham",
+        "Yves Bissouma released"
+      ],
+      "rumored_in": [
+        {"player": "Folarin Balogun", "threat_to": ["Solanke", "Tel", "Richarlison"], "heat": "low", "note": "Guardian rumor mill"}
+      ],
+      "rumored_out": [
+        {"player": "Cristian Romero", "to": "Atlético Madrid ~£34m (deal reporting)", "heat": "high", "note": "If completed, van Hecke/Senesi/vdV lock CB minutes"},
+        {"player": "Mohammed Kudus", "to": "role/form risk more than sale", "heat": "medium", "note": "Dead H2 last year — only at steep discount"}
+      ],
+      "minutes_favorites": ["Tonali", "Porro", "Mateus Fernandes", "van Hecke", "Robertson", "Tel", "Solanke"],
+      "minutes_threats": [
+        "Tonali + Fernandes mega-fees = mid locked; old Spurs mid ranks outdated.",
+        "Romero sale would finalize CB pair (vdV + van Hecke/Senesi).",
+        "Attack still thin without a new 9 — Tel/Solanke share."
+      ],
+      "wc_preseason": "De Zerbi rebuild summer — friendlies useful for who plays progressive FB/mid, less for final scorelines.",
+      "injury_watch": [
+        {"player": "Micky van de Ven", "note": "Speed CB; prior soft-tissue — talent when fit", "chronic": true},
+        {"player": "Dominic Solanke", "note": "Prior injury year — discount, not ignore if starter", "chronic": true}
+      ],
+      "fan_pulse": "Tonali is the shiny toy. Porro still the boring correct FB. Romero exit almost priced in by media.",
+      "fantasy_note": "Tonali/Porro/van Hecke/Fernandes. Kudus only free. Romero — wait for confirmation before drafting Spurs CB2.",
+      "edge_notes": "If Romero to Atleti confirms before draft, boost van Hecke/Senesi fair picks."
+    },
+    {
+      "id": "BHA",
+      "name": "Brighton",
+      "manager": "Fabian Hürzeler",
+      "manager_note": "Progressive possession continuity.",
+      "formation": "4-2-3-1 / 3-4-2-1",
+      "pred_finish": 9,
+      "ins_confirmed": [
+        "Luka Vušković (TOT) £50m",
+        "Pascal Struijk (LEE)",
+        "Costinha (Olympiacos)",
+        "Others depth"
+      ],
+      "outs_confirmed": [
+        "Jan-Paul van Hecke → Spurs £52m",
+        "Danny Welbeck → Chelsea",
+        "Brajan Gruda → Leipzig loan"
+      ],
+      "rumored_in": [],
+      "rumored_out": [
+        {"player": "Kaoru Mitoma / Minteh", "to": "always late interest possible", "heat": "low", "note": "Default is both stay; Minteh role volatility remains"}
+      ],
+      "minutes_favorites": ["Groß", "Mitoma", "Vušković/Struijk", "Minteh", "Verbruggen"],
+      "minutes_threats": [
+        "van Hecke sold — Vušković £50m is the new CB investment.",
+        "Welbeck sold — Rutter/Welbeck void; younger F options."
+      ],
+      "wc_preseason": "Standard — don't overreact to Minteh friendly hat-tricks.",
+      "injury_watch": [
+        {"player": "Kaoru Mitoma", "note": "Prior injury absences — still draft when healthy ADP", "chronic": true}
+      ],
+      "fan_pulse": "Mitoma/Groß trusted. Minteh argumentative.",
+      "fantasy_note": "Groß/Mitoma. Vušković as CB dart. Minteh only value.",
+      "edge_notes": "van Hecke is Spurs now — update your D queues."
+    },
+    {
+      "id": "BOU",
+      "name": "AFC Bournemouth",
+      "manager": "Marco Rose",
+      "manager_note": "Post-Iraola. Vertical athleticism.",
+      "formation": "4-2-3-1 / 4-3-3",
+      "pred_finish": 10,
+      "ins_confirmed": [
+        "Antonio Silva (Benfica) £25.7m",
+        "Juanlu Sánchez (Sevilla)",
+        "Álvaro Rodríguez (Elche)"
+      ],
+      "outs_confirmed": [
+        "Marcos Senesi → Tottenham free",
+        "Hamed Traoré → Marseille",
+        "Enes Ünal → Getafe free",
+        "Semenyo already at City (prior)"
+      ],
+      "rumored_in": [],
+      "rumored_out": [],
+      "minutes_favorites": ["Truffert", "Tavernier", "Evanilson", "Alex Scott", "Antonio Silva", "James Hill"],
+      "minutes_threats": [
+        "Senesi gone — Silva is the CB add; Hill/Truffert still the fantasy D paths.",
+        "Semenyo gone long ago — attack is Evanilson + Tavernier-led."
+      ],
+      "wc_preseason": "Rose install — early friendlies noisy. Trust PL-proven Truffert/Tavernier.",
+      "injury_watch": [],
+      "fan_pulse": "Truffert remains a D darling. Don't draft 'old Iraola BOU' names that left.",
+      "fantasy_note": "Truffert/Tavernier/Evanilson. Senesi is Spurs.",
+      "edge_notes": ""
+    },
+    {
+      "id": "CRY",
+      "name": "Crystal Palace",
+      "manager": "Pierre Sage",
+      "manager_note": "From Lens (2025/26: 2nd in Ligue 1 behind PSG). 3-4-2-1 / 3-4-3, aggressive wing-backs — Glasner continuity, not a 4-back reset.",
+      "formation": "3-4-2-1 / 3-4-3 (WBs required)",
+      "pred_finish": 11,
+      "ins_confirmed": [
+        "Oscar Mingueza (Celta) free",
+        "Takehiro Tomiyasu (Ajax) free",
+        "Dwight McNeil (EVE)",
+        "Evann Guessand (AVL) loan"
+      ],
+      "outs_confirmed": [
+        "Maxence Lacroix → Chelsea",
+        "Brennan Johnson → Everton",
+        "Guehi already at City (prior)"
+      ],
+      "rumored_in": [],
+      "rumored_out": [],
+      "minutes_favorites": ["Muñoz", "Mateta", "Sarr", "Wharton", "McNeil", "Henderson", "Mitchell"],
+      "minutes_threats": [
+        "Guehi + Lacroix gone — CS/structure down; attacking WB volume is the path, not clean sheets.",
+        "McNeil add = competition for Sarr/Pino wide minutes, not for Muñoz’s WB slot.",
+        "Muñoz 25/26 H2 was injury, not a Sage/Glasner role change."
+      ],
+      "wc_preseason": "Sage already plays WBs high in a 3-2-5 look. Don’t wait for a 4atb ‘tell’ that isn’t coming.",
+      "injury_watch": [
+        {"player": "Daniel Muñoz", "note": "Missed/limited 25/26 — not a chronic fade. Healthy + Sage WBs = D1 usage.", "chronic": false},
+        {"player": "Takehiro Tomiyasu", "note": "Injury-prone history — depth not ironman", "chronic": true}
+      ],
+      "fan_pulse": "Muñoz is still the Palace fantasy cornerstone. Sage was hired in part because Lens looked like Glasner-ball.",
+      "fantasy_note": "Muñoz ADP ~26 is FAIR D1 (injury-adjusted). Mateta/Sarr/Wharton next. Don’t fade Muñoz for ‘new manager 4atb’.",
+      "edge_notes": "CB downgrade is real for CS. WB attacking returns should still be there if he’s fit."
+    },
+    {
+      "id": "NFO",
+      "name": "Nottingham Forest",
+      "manager": "Oliver Glasner",
+      "manager_note": "3-4-3 wing-back system — massive for Neco + MGW.",
+      "formation": "3-4-3",
+      "pred_finish": 12,
+      "ins_confirmed": [
+        "Ousmane Diomande (Sporting)",
+        "Xaver Schlager (RB Leipzig) free"
+      ],
+      "outs_confirmed": [
+        "Elliot Anderson → Man City £116m"
+      ],
+      "rumored_in": [
+        {"player": "More WB/attack tools possible", "threat_to": ["Hutchinson", "Aina"], "heat": "low", "note": "Glasner usually wants athletic WBs"}
+      ],
+      "rumored_out": [],
+      "minutes_favorites": ["Morgan Gibbs-White", "Neco Williams", "Diomande", "Schlager", "Sels", "Aina"],
+      "minutes_threats": [
+        "Anderson sold — MGW + Schlager absorb mid progressive role.",
+        "Diomande is the new CB investment for Glasner three."
+      ],
+      "wc_preseason": "Glasner system install — WB friendlies are useful; ignore scorelines.",
+      "injury_watch": [],
+      "fan_pulse": "MGW + Neco are the Glasner fantasy stack. Anderson nostalgia is City now.",
+      "fantasy_note": "MGW elite. Neco elevated. Anderson is MCI.",
+      "edge_notes": "Diomande/Schlager — mid-late if they start preseason."
+    },
+    {
+      "id": "BRF",
+      "name": "Brentford",
+      "manager": "Keith Andrews",
+      "manager_note": "Structure + set pieces.",
+      "formation": "4-3-3 / 3-5-2",
+      "pred_finish": 13,
+      "ins_confirmed": [
+        "Jaidon Anthony (BUR)",
+        "Callum Wilson (WHU) free",
+        "Mamadou Sangaré (Lens)",
+        "Jannik Schuster (Salzburg)"
+      ],
+      "outs_confirmed": [
+        "Jordan Henderson → Chelsea free"
+      ],
+      "rumored_in": [],
+      "rumored_out": [],
+      "minutes_favorites": ["Igor Thiago", "Damsgaard", "Ouattara", "Schade", "Jensen", "Anthony"],
+      "minutes_threats": [
+        "Wilson free — competes with Thiago/Schade; age + injury history = late only.",
+        "Anthony from Burnley can steal wide minutes."
+      ],
+      "wc_preseason": "Normal — Thiago/Damsgaard production > friendlies.",
+      "injury_watch": [
+        {"player": "Callum Wilson", "note": "Chronically injury-prone — ignore as Thiago threat for season-long", "chronic": true}
+      ],
+      "fan_pulse": "Thiago + Damsgaard still the brand. Wilson is a meme/injury trap.",
+      "fantasy_note": "Thiago/Damsgaard/Ouattara. Wilson only ultra-late.",
+      "edge_notes": ""
+    },
+    {
+      "id": "EVE",
+      "name": "Everton",
+      "manager": "David Moyes",
+      "manager_note": "Structure, set pieces, ironman mids.",
+      "formation": "4-2-3-1 / 4-4-1-1",
+      "pred_finish": 14,
+      "ins_confirmed": [
+        "Hayden Hackney (MID) £25m",
+        "Brennan Johnson (CRY)",
+        "Christian Nørgaard (ARS)",
+        "Merlin Röhl (Freiburg)",
+        "Tyrique George (CHE permanent)"
+      ],
+      "outs_confirmed": [
+        "Dwight McNeil → Palace",
+        "Idrissa Gueye released",
+        "Seamus Coleman released"
+      ],
+      "rumored_in": [],
+      "rumored_out": [],
+      "minutes_favorites": ["James Garner", "Tarkowski", "Ndiaye", "Hackney", "Johnson", "Pickford", "Beto"],
+      "minutes_threats": [
+        "Hackney £25m + Nørgaard = mid competition; Garner still the engine until proven otherwise.",
+        "Johnson is the shiny attacker — can leapfrog Ndiaye/Beto weeks."
+      ],
+      "wc_preseason": "Moyes will play veterans early — good for Garner/Tarkowski trust.",
+      "injury_watch": [],
+      "fan_pulse": "Garner is the consensus value mid. Johnson is the spicy add.",
+      "fantasy_note": "Garner/Tarkowski/Ndiaye/Johnson. Hackney if he starts.",
+      "edge_notes": "McNeil is Palace — don't draft EVE."
+    },
+    {
+      "id": "FUL",
+      "name": "Fulham",
+      "manager": "Álvaro Arbeloa",
+      "manager_note": "New. Early midfield-three notes in preseason reporting.",
+      "formation": "4-3-3 / 4-2-3-1",
+      "pred_finish": 15,
+      "ins_confirmed": [
+        "Shea Charles (SOU) £30m",
+        "Gonzalo García (Real Madrid)",
+        "César Palacios (Real Madrid)",
+        "Jonah Kusi-Asare (Bayern)"
+      ],
+      "outs_confirmed": [
+        "Harry Wilson → Leeds free",
+        "Raúl Jiménez → Wolves free",
+        "Saša Lukić → Ipswich",
+        "Issa Diop → Ipswich"
+      ],
+      "rumored_in": [],
+      "rumored_out": [],
+      "minutes_favorites": ["Iwobi", "Shea Charles", "Robinson", "Leno", "new Madrid kids (watch)"],
+      "minutes_threats": [
+        "Wilson/Jiménez sold — old FUL attack stacks dead.",
+        "Charles £30m likely locks mid next to Iwobi."
+      ],
+      "wc_preseason": "New coach — a few friendlies useful for Charles/Iwobi pairing.",
+      "injury_watch": [],
+      "fan_pulse": "Don't draft Wilson as FUL. Iwobi remains the safe piece.",
+      "fantasy_note": "Iwobi/Charles/Robinson. Wilson is LEE. Jiménez is WOL.",
+      "edge_notes": ""
+    },
+    {
+      "id": "WHU",
+      "name": "West Ham United",
+      "manager": "Club coach / continuity",
+      "manager_note": "Bowen left league. Midfield sell-off of Mateus Fernandes.",
+      "formation": "3-4-2-1 / 4-2-3-1",
+      "pred_finish": 16,
+      "ins_confirmed": [
+        "Manor Solomon (TOT)"
+      ],
+      "outs_confirmed": [
+        "Jarrod Bowen left league — OFF BOARD",
+        "Mateus Fernandes → Spurs £85m",
+        "Callum Wilson → Brentford free"
+      ],
+      "rumored_in": [
+        {"player": "Replacement attacker mandatory", "threat_to": ["Summerville", "Castellanos"], "heat": "high", "note": "Without Bowen they must buy — late window could change F order"}
+      ],
+      "rumored_out": [],
+      "minutes_favorites": ["Souček", "Summerville", "Solomon", "Mavropanos", "Wan-Bissaka"],
+      "minutes_threats": [
+        "Bowen gone — do not draft any WHU early.",
+        "Fernandes sold — Souček remains set-piece mid."
+      ],
+      "wc_preseason": "Ignore until a new star attacker is signed.",
+      "injury_watch": [],
+      "fan_pulse": "Bowen-less WHU is waiver wire territory.",
+      "fantasy_note": "Late Souček/Summerville only.",
+      "edge_notes": "If they sign a 20+ goal winger before Sep 1, re-open WHU attack."
+    },
+    {
+      "id": "LEE",
+      "name": "Leeds United",
+      "manager": "Daniel Farke",
+      "manager_note": "Promoted control midfield; Stach engine.",
+      "formation": "4-2-3-1 / 4-3-3",
+      "pred_finish": 17,
+      "ins_confirmed": [
+        "Harry Wilson (FUL) free",
+        "James Trafford (MCI) £40m",
+        "Tarik Muharemović (Sassuolo)"
+      ],
+      "outs_confirmed": [
+        "Illan Meslier → Arsenal free",
+        "Pascal Struijk → Brighton",
+        "Karl Darlow → Man Utd"
+      ],
+      "rumored_in": [],
+      "rumored_out": [],
+      "minutes_favorites": ["Anton Stach", "Harry Wilson", "DCL", "Trafford", "Ampadu", "Okafor"],
+      "minutes_threats": [
+        "Wilson free — dual-pos scorer upgrade; can take set pieces/chance share from Aaronson types.",
+        "Trafford £40m = clear GK project."
+      ],
+      "wc_preseason": "Promoted side — Farke will lean on Championship core + Wilson/Stach.",
+      "injury_watch": [
+        {"player": "Dominic Calvert-Lewin", "note": "Injury history — still the 9 when fit; have Okafor backup plan", "chronic": true}
+      ],
+      "fan_pulse": "Stach + Wilson is the Leeds fantasy pair.",
+      "fantasy_note": "Stach mid. Wilson dual-pos. Trafford late GK. DCL if healthy ADP.",
+      "edge_notes": ""
+    },
+    {
+      "id": "SUN",
+      "name": "Sunderland",
+      "manager": "Régis Le Bris",
+      "manager_note": "Promoted. Le Fée creative hub.",
+      "formation": "4-2-3-1 / 4-3-3",
+      "pred_finish": 18,
+      "ins_confirmed": [
+        "Thomas Meunier (Lille) free"
+      ],
+      "outs_confirmed": [
+        "Several releases (Neil, Traoré, etc.)"
+      ],
+      "rumored_in": [
+        {"player": "More PL-ready attackers possible", "threat_to": ["Brobbey", "Isidor"], "heat": "medium", "note": "Promoted clubs keep buying — F order fluid until window closes"}
+      ],
+      "rumored_out": [],
+      "minutes_favorites": ["Enzo Le Fée", "Mukiele", "Xhaka", "Roefs", "Meunier"],
+      "minutes_threats": [
+        "Le Fée remains the one trusted PL-quality creator from last year data."
+      ],
+      "wc_preseason": "Promoted — minutes for Championship holdovers matter more than big-club friendlies.",
+      "injury_watch": [],
+      "fan_pulse": "Le Fée is the only early-ish SUN name.",
+      "fantasy_note": "Le Fée value. Mukiele D. Rest late.",
+      "edge_notes": ""
+    },
+    {
+      "id": "IPS",
+      "name": "Ipswich Town",
+      "manager": "Gary O'Neil",
+      "manager_note": "Promoted + new manager. High variance.",
+      "formation": "4-2-3-1",
+      "pred_finish": 19,
+      "ins_confirmed": [
+        "Daizen Maeda (Celtic)",
+        "Abdul Fatawu (LEI)",
+        "Saša Lukić (FUL)",
+        "Issa Diop (FUL)",
+        "Chuba Akpom (Ajax)",
+        "Kjell Scherpen",
+        "Florentino Luís (BUR)"
+      ],
+      "outs_confirmed": [],
+      "rumored_in": [],
+      "rumored_out": [],
+      "minutes_favorites": ["Maeda", "Fatawu", "Lukić", "Diop"],
+      "minutes_threats": [
+        "Entire attack is new — Fantrax proj can invent volume; wait for locked XI.",
+        "O'Neil rotation habits unknown with this squad."
+      ],
+      "wc_preseason": "ESPN: minimal WC disruption for some promoted paths — still don't pay early for IPS.",
+      "injury_watch": [],
+      "fan_pulse": "Lottery tickets only.",
+      "fantasy_note": "Deep only until starters are obvious.",
+      "edge_notes": "Maeda/Fatawu if they start every friendly + GW1 — then mid-late darts."
+    },
+    {
+      "id": "COV",
+      "name": "Coventry City",
+      "manager": "Frank Lampard",
+      "manager_note": "Promoted. Championship continuity.",
+      "formation": "4-2-3-1 / 4-3-3",
+      "pred_finish": 20,
+      "ins_confirmed": [
+        "Caleb Yirenkyi (Nordsjælland) £23.1m",
+        "Gustavo Hamer (SHU)",
+        "Carl Rushworth (BHA)",
+        "Loum Tchaouna (BUR)",
+        "Aurele Amenda (Frankfurt)"
+      ],
+      "outs_confirmed": [],
+      "rumored_in": [],
+      "rumored_out": [],
+      "minutes_favorites": ["Hamer", "Yirenkyi (if forced fee)"],
+      "minutes_threats": ["All — promoted chaos."],
+      "wc_preseason": "Ignore for early draft.",
+      "injury_watch": [],
+      "fan_pulse": "Championship heroes rarely return PL volume year one.",
+      "fantasy_note": "Last rounds only.",
+      "edge_notes": ""
+    },
+    {
+      "id": "HUL",
+      "name": "Hull City",
+      "manager": "Club coach",
+      "manager_note": "Promoted/new PL side in board data — treat as deep.",
+      "formation": "4-2-3-1",
+      "pred_finish": 20,
+      "ins_confirmed": [
+        "Jack Butland (Rangers)",
+        "Matt Targett (NEW) free",
+        "Hidemasa Morita (Sporting) free",
+        "Nobel Mendy (Rayo) club-record",
+        "Others"
+      ],
+      "outs_confirmed": [],
+      "rumored_in": [],
+      "rumored_out": [],
+      "minutes_favorites": [],
+      "minutes_threats": ["Everyone — new PL environment."],
+      "wc_preseason": "Deep only.",
+      "injury_watch": [],
+      "fan_pulse": "Not early draft material.",
+      "fantasy_note": "Ignore early.",
+      "edge_notes": ""
+    }
+  ]
+}

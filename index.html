@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>26/27 Draft Big Board · 12-team snake</title>
+  <link rel="stylesheet" href="styles.css?v=95" />
+</head>
+<body class="shell">
+  <header class="top">
+    <div class="brand">
+      <h1>26/27 Big Board</h1>
+      <p class="sub">12-team snake · you pick 12th (then 13) · top 400 · expected 26/27 Fantrax FPts</p>
+    </div>
+    <div class="header-stats" id="headerStats"></div>
+    <div class="header-actions">
+      <button type="button" id="btnUndo" title="Undo last draft action">Undo</button>
+      <button type="button" id="btnReset" class="danger">Reset draft</button>
+      <button type="button" id="btnExport">Export JSON</button>
+      <label class="file-btn">Import <input type="file" id="importFile" accept="application/json" hidden /></label>
+    </div>
+  </header>
+
+  <nav class="tabs" role="tablist">
+    <button type="button" class="tab active" data-tab="big-board">Big board</button>
+    <button type="button" class="tab" data-tab="your-picks">Your picks</button>
+    <button type="button" class="tab" data-tab="teams">Team intel</button>
+    <button type="button" class="tab" data-tab="transfers">Transfers</button>
+    <button type="button" class="tab" data-tab="method">Method</button>
+  </nav>
+
+  <section class="draft-bar">
+    <div class="draft-bar-main">
+      <span class="label">Overall pick</span>
+      <strong id="overallPick">1</strong>
+      <span class="sep">·</span>
+      <span id="onTheClock" class="on-clock">YOU are on the clock</span>
+      <span class="sep">·</span>
+      <button type="button" id="btnRoomPick" class="secondary">Make room pick</button>
+      <button type="button" id="btnRoomRun" class="secondary">Room → my next pick</button>
+    </div>
+    <div class="search-wrap">
+      <input type="search" id="search" placeholder="Search player, team, pos" autocomplete="off" />
+      <div class="pos-toggles" id="barPosToggles" title="All = every position. Click F/M/D/G to isolate, click again to add or remove.">
+        <button type="button" class="pos-tog" data-pos="all">All</button>
+        <button type="button" class="pos-tog chip-square" data-pos="F">F</button>
+        <button type="button" class="pos-tog chip-square" data-pos="M">M</button>
+        <button type="button" class="pos-tog chip-square" data-pos="D">D</button>
+        <button type="button" class="pos-tog chip-square" data-pos="G">G</button>
+      </div>
+      <select id="availFilter">
+        <option value="available">Available</option>
+        <option value="all">All</option>
+        <option value="taken">Taken</option>
+        <option value="later">Waivers</option>
+      </select>
+    </div>
+  </section>
+
+  <main>
+    <!-- YOUR PICKS -->
+    <div id="panel-your-picks" class="panel">
+      <div class="panel-head">
+        <h2>Your picks</h2>
+        <p>
+          One box per your seat. Open seats do not all show the same #1 — first empty seat is BPA, the next seat is the next-best leftover, and so on.
+          Click a name for the full card. Locked seats show who you took.
+        </p>
+      </div>
+      <div id="yourPicks" class="your-picks"></div>
+      <div class="roster-box">
+        <h3>Your roster so far</h3>
+        <div id="yourRoster" class="chip-row"></div>
+      </div>
+    </div>
+
+    <!-- BIG BOARD -->
+    <div id="panel-big-board" class="panel active">
+      <div class="snake-wrap">
+        <div class="snake-head" id="snakeHead"></div>
+        <div id="snakeBoard" class="snake-board"></div>
+      </div>
+    </div>
+
+    <!-- TEAMS -->
+    <div id="panel-teams" class="panel">
+      <div class="panel-head">
+        <h2>26/27 club + player intel</h2>
+        <p>
+          Club window notes plus every player on the board, grouped by club. Search, open a card, move sliders.
+          Window open until <strong>1 Sep</strong>.
+        </p>
+        <div class="research-tools">
+          <input type="search" id="researchSearch" placeholder="Search any player on the board" autocomplete="off" />
+        </div>
+      </div>
+      <div id="intelBanner" class="intel-banner"></div>
+      <div id="teamsGrid" class="teams-grid"></div>
+    </div>
+
+    <!-- TRANSFERS -->
+    <div id="panel-transfers" class="panel">
+      <div class="panel-head">
+        <h2>Rumored inbound deals</h2>
+        <p>
+          Anyone realistically linked who could start for a Premier League XI. Heat = how live the deal is, not how good the player is.
+          Romano / Guardian / ESPN / Sky / BBC / Transfermarkt. Not on the big board until you add them. Window to 1 Sep.
+        </p>
+      </div>
+      <div id="transferGrid" class="transfer-grid"></div>
+    </div>
+
+    <!-- METHOD -->
+    <div id="panel-method" class="panel">
+      <div class="panel-head"><h2>Scoring method (v23)</h2></div>
+      <div class="method-card">
+        <p>Every <span class="info-i" style="display:inline-flex">i</span> on the board opens the same definitions. Color on intel: green = good job (including remaining elite), gray = ordinary, red = bad job. Color on Eval: first tag is real value vs our board; second is perceived value vs locked ADP rank.</p>
+        <ul>
+          <li><strong>Starting point (Base) always sums to 100%.</strong> First a history mix: 23/24 10%, 24/25 22%, 25/26 38%, 25/26 H2 pace 30% — those four are 100% of history, not of Base. Empty years are dropped and that mix is renormalized. Then Base = 60% history mix + 40% Fantrax 26/27 proj. As a share of Base that is about 6% / 13% / 23% / 18% / 40%. Do not add the history percents to the 40% proj or you will get 140%.</li>
+          <li><strong>Minutes</strong> is total expected 26/27 minutes, 0–3420 (90 × 38). It starts at last season’s minutes. /game under the slider is total ÷ 38. The formula still uses the % change vs last year to scale Base.</li>
+          <li><strong>Situation sliders are year-over-year bonus / penalty, −100 to +100</strong> (Manager, Spot, Health, Cast, Club situation, Breakout, Club). Use the full stick: +80 elite lock, +45 clear plus, +15 slight plus, 0 same as last year, −15 slight minus, −45 real problem, −80 disaster. Do not park a great job at +8.</li>
+          <li><strong>How hard sliders hit Score:</strong> Intel is the weighted mix of those sliders. Score then walks from the Intel-0 expected value toward Floor or Ceiling. A combined Intel of about <strong>±55</strong> reaches the bound (used to take ±100). One loud slider now moves the rank a real amount. Minutes vs last year still scales Base before that walk.</li>
+          <li><strong>Copy these when you set a slider</strong>
+            <ul>
+              <li>Haaland spot <strong>+88</strong>, club situation <strong>+90</strong> — locked 9 under any manager.</li>
+              <li>Bruno manager <strong>+78</strong>, spot <strong>+72</strong> — Carrick 10, attack built around him.</li>
+              <li>Raya spot <strong>+82</strong> — unchallenged #1. Gabriel spot <strong>+58</strong> — CB1 while Saliba is out.</li>
+              <li>Sesko breakout <strong>+72</strong>, spot <strong>+62</strong> — year-2 locked United 9.</li>
+              <li>Anderson breakout <strong>+68</strong>, club <strong>+72</strong> — £116m into a title midfield.</li>
+              <li>Semenyo spot <strong>−52</strong>, Δmin <strong>−40</strong> — City rotation vs last year’s ironman. Cast <strong>+55</strong> because the supply is now elite.</li>
+              <li>Watkins cast <strong>−58</strong> — Rogers sold. Enzo club situation <strong>−52</strong> — window limbo.</li>
+              <li>Reece James health <strong>−55</strong> — prone both years. Colwill health <strong>0</strong> — freak ACL. Saliba health <strong>−35</strong> — live back cloud only.</li>
+              <li>Onana Δmin <strong>−80</strong> — disaster usage.</li>
+            </ul>
+          </li>
+          <li><strong>Floor and Ceiling sit on Base, not on minutes.</strong> Floor 0 = Base FPts, Floor −100 = 0 FPts. Ceiling 0 = Base FPts, Ceiling +250 = 2.5× Base. Those two numbers start as our research estimate so every player has a starting position — you can edit them. They are the hard min and hard max. Minutes, Manager, Spot, Health, Cast, Club situation, Breakout, and Club only decide how close Score sits to that floor or that ceiling.</li>
+          <li><strong>Score</strong> always sees the range. Expected value at Intel 0 is timed Base plus 18% of (ceiling + floor − 2×timed). Then t = intel / 55 walks from that expected value: about +55 → Ceiling FPts, about −55 → Floor FPts. Rank is this Score. Real tags use Score-rank vs this pick. Perceived tags use locked Fantrax ADP rank vs this pick.</li>
+          <li><strong>Example — Haaland:</strong> Base is huge from last year’s FPts. Minutes stay locked. The Floor FPts is still a smash year because Base is that high. Situation intel can sit near 0.</li>
+          <li><strong>Example — Semenyo:</strong> last year he was an ironman. City rotation is a worse job, so Minutes and Spot are low and Score sits under a naive repeat of 25/26, still inside his Floor–Ceiling band.</li>
+          <li><strong>Example — Sesko:</strong> year-2 locked United 9 is a good job, so Spot / Breakout walk Score up toward a high Ceiling FPts versus raw year-1 totals.</li>
+          <li>Cast means supply for <em>his</em> returns, not “more stars steal his minutes” (that is Spot).</li>
+          <li><strong>Club situation</strong> (16% of situation intel) is the most likely path: stay, transfer, competition, and age in one score. Haaland is 100 (plays under any manager). Gakpo is priced as a Spurs starting LW at about £60m, which is a plus versus Liverpool rotation. Kerkez gets a boost for Iraola (his old Bournemouth manager). Welbeck is dinged for age plus Chelsea depth. Leave-the-league is a minus. Stay and Transfer are no longer separate columns.</li>
+          <li><strong>Club</strong> is predicted 26/27 strength (9% of situation intel). Title clubs sit ~88–92. Mid-table is 50. Promoted sides ~40. A slight reward for playing at a bigger club, not a replacement for minutes or role.</li>
+          <li><strong>Real value</strong> (first tag) is our Score-rank vs this pick. drop% = (this pick − board rank) / this pick. Steal ≥15% drop. Good 6–15%. Fair −8% to 6%. Scam = more than 8% too early versus our board.</li>
+          <li><strong>Fantrax live fields</strong> (ADP, ADP rank, RkOv, 26/27 FPts, FP/G, % drafted, ROS, team, pos) come from the official league export (14 Aug 2026, 696 players). The board overlays that file on load. ADP rank is the locked order of those ADPs (lowest ADP = rank 1). ADP above the last snake pick is still shown. Blank means Fantrax has no ADP.</li>
+          <li><strong>Perceived value</strong> (second tag) is this pick vs locked ADP <em>rank</em> — the unchanging order of official ADPs among every player who has one (lowest ADP = rank 1). Not the raw average, and not re-ranked as people come off the board. pct = (this pick − ADP rank) / this pick. Early &lt; −20%. On time −20% to −8%. Good −8% to +12%. Excellent ≥ +12%. No official ADP = no tag.</li>
+          <li><strong>vs @pick</strong> is Score minus the draft line of best fit at the pick that is on the clock: 581 − 82.8 × ln(pick). Pick 1 = 581. Pick 20 ≈ 333. The same live pick is used for every player. When the overall pick advances, every row’s surplus updates. Green = above the curve. Red = below.</li>
+          <li>12-team snake. You are seat 12: last pick of odd rounds, first pick of even rounds. Excluded: Mohamed Salah, Jarrod Bowen, João Gomes (preseason knock — later FA). Window to 1 Sep. Your seats:  <code id="picksList"></code></li>
+        </ul>
+      </div>
+    </div>
+  </main>
+
+  <aside id="availDock" class="avail-dock">
+    <div id="availResizer" class="avail-resizer" title="Drag to resize"></div>
+    <div class="top-avail-head">
+      <div>
+        <h2>Top available</h2>
+        <p>Search during the live draft. Positions: any mix of F, M, D, G. Click a row for the writeup.</p>
+      </div>
+      <div class="avail-controls">
+        <input type="search" id="availSearch" placeholder="Find player — type a name" autocomplete="off" aria-label="Search available players" />
+        <div class="pos-toggles" id="availPosToggles">
+          <button type="button" class="pos-tog" data-pos="all">All</button>
+          <button type="button" class="pos-tog chip-square" data-pos="F">F</button>
+          <button type="button" class="pos-tog chip-square" data-pos="M">M</button>
+          <button type="button" class="pos-tog chip-square" data-pos="D">D</button>
+          <button type="button" class="pos-tog chip-square" data-pos="G">G</button>
+        </div>
+      </div>
+    </div>
+    <div class="board-table-wrap avail-wrap">
+      <table class="board-table" id="availTable">
+        <thead>
+          <tr id="availHead">
+            <th class="avail-sticky eye-cell" data-label="Hide">Hide</th>
+            <th data-sort="fair" class="avail-sticky">Rank</th>
+            <th data-sort="eval" class="avail-sticky">Real</th>
+            <th data-sort="adp_eval" class="avail-sticky">Perceived</th>
+            <th data-sort="name" class="col-hi col-player avail-sticky avail-sticky-end">Player</th>
+            <th data-sort="pos">Pos</th>
+            <th data-sort="adp" class="col-hi col-adp">ADP</th>
+            <th data-sort="adp_rank" class="col-adp-rank">ADP rank</th>
+            <th data-sort="f25_26">25/26</th>
+            <th data-sort="fusion" class="col-hi col-score">Score</th>
+            <th data-sort="floor" class="rng rng-lo" data-label="Floor">Floor</th>
+            <th data-sort="fusion_num" class="rng rng-base" data-label="Base">Base</th>
+            <th data-sort="ceiling" class="rng rng-hi" data-label="Ceil">Ceil</th>
+            <th data-sort="vs_curve" data-label="vs @1">vs @1</th>
+            <th data-sort="intel_score" class="col-hi col-intel-start">Intel</th>
+            <th data-sort="minutes_yoy">Min</th>
+            <th data-sort="manager_fit">Manager</th>
+            <th data-sort="spot_open">Spot</th>
+            <th data-sort="health">Health</th>
+            <th data-sort="cast">Cast</th>
+            <th data-sort="club_situation">Situation</th>
+            <th data-sort="breakout">Breakout</th>
+            <th data-sort="club_performance">Club</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody id="availBody"></tbody>
+      </table>
+      <div id="waiverDock" class="later-pickup waiver-dock" hidden></div>
+    </div>
+  </aside>
+
+  <div id="playerModal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-scroll">
+      <div class="modal-backdrop" data-close-modal></div>
+      <div class="modal-card" id="playerModalCard"></div>
+    </div>
+  </div>
+
+  <div id="pickModal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-scroll">
+      <div class="modal-backdrop" data-close-pick></div>
+      <div class="modal-card pick-card" id="pickModalCard"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="app.js?v=95"></script>
+</body>
+</html>
